@@ -1,0 +1,116 @@
+/* ===== Style global ===== */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-top: 20px;
+}
+
+/* ===== Conteneur ===== */
+.container {
+    width: 80%;
+    margin: 30px auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== Tableau ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th, table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+table th {
+    background-color: #1976d2;
+    color: white;
+}
+
+table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* ===== Formulaire ===== */
+form {
+    width: 60%;
+    margin: 20px auto;
+}
+
+label {
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0 15px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+input[type="submit"],
+.button {
+    background-color: #1976d2;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+input[type="submit"]:hover,
+.button:hover {
+    background-color: #125aa0;
+}
+
+/* ===== Boutons actions ===== */
+.actions a {
+    margin: 0 5px;
+}
+
+.button.delete {
+    background-color: #d32f2f;
+}
+
+.button.delete:hover {
+    background-color: #a52828;
+}
+
+/* ===== Messages ===== */
+.message {
+    text-align: center;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.message.error {
+    color: #d32f2f;
+}
+
+.message.success {
+    color: #388e3c;
+}
+
+.error {
+    color: red;
+    font-size: 0.9em;
+    display: block;      /* force le message sur une nouvelle ligne */
+    margin-bottom: 5px;  /* espace sous le message */
+}
+
